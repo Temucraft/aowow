@@ -1,6 +1,6 @@
 -- Temucraft: launcher news page (?news)
 --   news_source  where the launcher's news.json and changelog.json are: the address of the folder the launcher's
---                manifest.json is in (https://files.example.com/wow/), or that folder on this machine (/var/www/wow-files)
+--                manifest.json is in (https://files.example.com/wow/), or that folder on this machine (/srv/wow-files)
 --   news_cache   how many seconds the site keeps its copy before it reads the files again
 DELETE FROM `aowow_config` WHERE `key` IN ('news_source', 'news_cache');
 INSERT INTO `aowow_config` (`key`, `value`, `default`, `cat`, `flags`, `comment`) VALUES

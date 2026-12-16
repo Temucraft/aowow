@@ -75,3 +75,4 @@ __pycache__/
 
 # written by setup (the server's own races)
 /config/races.inc.php
+setup/tools/clientdata/paths.local.sh

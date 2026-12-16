@@ -9,7 +9,7 @@ if (!defined('AOWOW_REVISION'))
  *
  * The launcher reads news.json and changelog.json next to its manifest.json on the server's file host; this page
  * reads the same two files. news_source in aowow_config is either the address of that folder
- * (https://files.example.com/wow/) or a folder on this machine (/var/www/wow-files). The files are kept in the
+ * (https://files.example.com/wow/) or a folder on this machine (/srv/wow-files). The files are kept in the
  * cache folder for news_cache seconds, and the last good copy is shown when the source can't be reached.
  *
  * Each file is a list of {"date": "YYYY-MM-DD", "title": "...", "text": "...", "link": "https://..."}, newest first.
