@@ -1,7 +1,15 @@
 > [!WARNING]
 > The Temucraft changes in this fork were made using AI ([Claude](https://www.anthropic.com/claude), from [Anthropic](https://www.anthropic.com/)).
-> They were made to be used on [Linux](https://www.kernel.org/doc/html/latest/). They may work, changed or not, on other platforms, but that is untested.
-> Tested and run on: [Ubuntu 24.04.5 LTS](https://documentation.ubuntu.com/server/), [PHP 8.3.6](https://www.php.net/manual/en/), [Apache 2.4.58](https://httpd.apache.org/docs/2.4/), [MySQL 8.0.46](https://dev.mysql.com/doc/refman/8.0/en/).
+>
+> They were made to be used on [Linux](https://www.kernel.org/doc/html/latest/).
+>
+> They may work, changed or not, on other platforms, but that is untested.
+>
+> Tested and run on:
+> - [Ubuntu 24.04.5 LTS](https://documentation.ubuntu.com/server/)
+> - [PHP 8.3.6](https://www.php.net/manual/en/)
+> - [Apache 2.4.58](https://httpd.apache.org/docs/2.4/)
+> - [MySQL 8.0.46](https://dev.mysql.com/doc/refman/8.0/en/)
 
 ![logo](../static/images/logos/home.png)
 
